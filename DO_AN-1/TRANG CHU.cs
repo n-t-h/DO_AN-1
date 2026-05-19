@@ -87,6 +87,7 @@ namespace DO_AN_1
                 MessageBox.Show("Bạn không có quyền hạn để thực hiện chức năng này","Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Question);
             }
 
+
         }
 
         private void quảnLýTàiKhoảnToolStripMenuItem_Click(object sender, EventArgs e)
